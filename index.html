@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Agora Voice Prototype</title>
+
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        padding: 24px;
+        max-width: 700px;
+        margin: auto;
+      }
+
+      input,
+      button {
+        padding: 10px 12px;
+        margin: 6px 4px 6px 0;
+      }
+
+      #log {
+        margin-top: 16px;
+        padding: 12px;
+        border: 1px solid #ddd;
+        min-height: 120px;
+        white-space: pre-wrap;
+      }
+
+      #users {
+        margin-top: 10px;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h2>Agora Voice Call Prototype</h2>
+
+    <div>
+      <input id="appId" placeholder="Agora App ID" />
+      <input id="channel" placeholder="Channel name (e.g. room1)" />
+      <input id="token" placeholder="Token (leave empty for testing)" />
+      <input id="uid" placeholder="UID optional" />
+    </div>
+
+    <div>
+      <button id="join">Join Call</button>
+      <button id="leave">Leave Call</button>
+      <button id="mute">Mute/Unmute</button>
+    </div>
+
+    <div id="status"><strong>Status:</strong> Ready</div>
+    <div id="users">Users in channel: 0</div>
+    <div id="log"></div>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
