@@ -52,6 +52,10 @@ npx serve .
 - Channel name (e.g. `room1`)
 - Token (leave empty if your project allows tokenless testing)
 - UID (optional, default 0)
+  
+<img width="4032" height="1290" alt="token" src="https://github.com/user-attachments/assets/a115aa1c-e633-4969-b055-951dfd8fb08c" />
+
+<img width="2100" height="1578" alt="work" src="https://github.com/user-attachments/assets/aad05f25-3cdf-43ab-8eab-c860ff5ee401" />
 
 6. Click `Join Call`, then `Mute / Unmute`, then `Leave Call`.
 
